@@ -1,20 +1,20 @@
 {
-  "name": "torcheval",
-  "package": "torcheval",
-  "version": "1.0.0",
-  "title": "مكتبة torcheval — مكتبة torcheval للغة APL للغة APL",
-  "description": "مكتبة torcheval للغة APL. كلمات عربية للغة APL تلف حزمة torcheval.",
-  "entry": "torcheval_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "torcheval"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "torcheval"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-torcheval"
+ "name": "torcheval",
+ "package": "torcheval",
+ "version": "1.0.0",
+ "title": "مكتبة torcheval للغة APL",
+ "description": "مكتبة torcheval للغة APL. كلمات عربية للغة APL تلف حزمة torcheval.",
+ "entry": "torcheval_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "torcheval"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "torcheval"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-torcheval"
 }
