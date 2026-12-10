@@ -3,7 +3,7 @@
  "package": "torcheval",
  "version": "1.0.0",
  "title": "مكتبة torcheval للغة APL",
- "description": "مكتبة torcheval للغة APL. كلمات عربية للغة APL تلف حزمة torcheval.",
+ "description": "مقاييس تقييم نماذج PyTorch بأسماء عربية: التجميع والتصنيف.",
  "entry": "torcheval_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
